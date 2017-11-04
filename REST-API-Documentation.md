@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Sign-in](#Sign-in)
-2. [Sign-up](#Sign-up)
-3. [Change password](#Change-password)
+1. [Sign-in](#sign-in)
+2. [Sign-up](#sign-up)
+3. [Change password](#change-password)
 
 ## Sign-in
 #### Target URL
