@@ -3,6 +3,8 @@
 2. [Sign-up](#sign-up)
 3. [Change password](#change-password)
 4. [Change email](#change-email)
+5. [Request header](#request-header)
+6. [Response to errors](#response-to-errors)
 
 # API Documentation
 ## Sign-in
