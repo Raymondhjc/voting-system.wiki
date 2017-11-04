@@ -21,7 +21,7 @@
 #### Response
 Possible status: `Code: 200, 400`
 
-If credential is wrong, refer to response to error section.
+If credential is wrong, refer to response to [error section](#response-to-errors).
 
 If credential is correct, following response will be returned.
 
