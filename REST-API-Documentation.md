@@ -21,7 +21,7 @@
 #### Response
 Possible status: `Code: 200, 400`
 
-If credential is wrong, refer to [response to error](#"Response to error") section.
+If credential is wrong, refer to response to error section.
 
 If credential is correct, following response will be returned.
 
@@ -68,7 +68,7 @@ If credential is correct, following response will be returned.
 #### Response
 Possible status: `Code: 200, 400.`
 
-If error occur, such as username is taken, refer to [response to error](#"Response to error") section.
+If error occur, such as username is taken, refer to response to error section.
 
 If successful, an empty response with 200 OK will be returned.
 
