@@ -2,7 +2,7 @@
 #### Target URL
 `ServerURL + "/signin"`
 
-#### Request body
+#### Request
 
 ###### Example
 ```
@@ -41,7 +41,7 @@ If credential is correct, following response will be returned.
 ## Sign-up
 #### Target URL
 `ServerURL + "/signup"`
-#### Request body
+#### Request
 ###### Example
 ```
 {
@@ -71,6 +71,34 @@ Possible status: `Code: 200, 400.`
 If error occur, such as username is taken, refer to [response to errors](#response-to-errors) section.
 
 If successful, an empty response with 200 OK will be returned.
+
+## Change password
+#### Target URL
+`ServerURL + "/changePassword"`
+
+#### Request
+This request require authorization header, refer to [authorization](#authorization) section.
+
+###### Example
+```
+{
+  "password": "testPassword",
+  "newPassword": "testPassword"
+}
+```
+
+###### Fields
+| Global element | Description       | Type   | required |
+|:-------------- |:----------------- | ------ | -------- |
+| password       | Previous password | string | required |
+| newPassword    | The new password  | string | required |
+
+#### Response
+Possible status: `Code: 200, 400`
+
+If error occur, such as wrong password, refer to [Response to errors](#response-to-errors) section.
+
+If successful, an empty response with status 200 will be returned.
 
 ## Request Header
 To provide how request header should look like, here is an example.
