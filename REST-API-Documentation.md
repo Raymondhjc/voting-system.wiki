@@ -3,6 +3,7 @@
 2. [Sign-up](#sign-up)
 3. [Change password](#change-password)
 
+# API Documentation
 ## Sign-in
 #### Target URL
 `ServerURL + "/signin"`
