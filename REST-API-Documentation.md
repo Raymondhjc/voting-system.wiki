@@ -1,11 +1,11 @@
 # Table of Contents
 1. [Sign-in](#sign-in)
-2. [Sign-up](#sign-up)
-3. [Change password](#change-password)
-4. [Change email](#change-email)
-5. [Request header](#request-header)
-6. [Authorization](#authorization)
-7. [Response to errors](#response-to-errors)
+1. [Sign-up](#sign-up)
+1. [Change password](#change-password)
+1. [Change email](#change-email)
+1. [Request header](#request-header)
+1. [Authorization](#authorization)
+1. [Response to errors](#response-to-errors)
 
 # API Documentation
 ## Sign-in
