@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Sign-in](#Sign-in)
+2. [Sign-up](#Sign-up)
+3. [Change password](#Change-password)
+
 ## Sign-in
 #### Target URL
 `ServerURL + "/signin"`
