@@ -2,6 +2,7 @@
 1. [Sign-in](#sign-in)
 2. [Sign-up](#sign-up)
 3. [Change password](#change-password)
+4. [Change email](#change-email)
 
 # API Documentation
 ## Sign-in
@@ -105,6 +106,34 @@ Possible status: `Code: 200, 400`
 If error occur, such as wrong password, refer to [Response to errors](#response-to-errors) section.
 
 If successful, an empty response with status 200 will be returned.
+
+## Change email
+#### Target URL
+`ServerURL + "/changeEmail"`
+
+#### Request
+This request require authorization header, refer to [authorization](#authorization) section.
+
+###### Example
+```
+{
+  "newEmail": "test2@email.com"
+}
+```
+
+###### Fields
+| Global element | Description       | Type   | required |
+|:-------------- |:----------------- | ------ | -------- |
+| newEmail       | New email | string | required |
+
+
+#### Response
+Possible status: `Code: 200, 400`
+
+If error occur, such as invalid JWT, refer to [Response to errors](#response-to-errors) section.
+
+If successful, an empty response with status 200 will be returned.
+
 
 ## Request Header
 To provide how request header should look like, here is an example.
