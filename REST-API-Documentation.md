@@ -13,6 +13,7 @@
 `ServerURL + "/signin"`
 
 #### Request
+Method: `POST`
 
 ###### Example
 ```
@@ -52,6 +53,8 @@ If credential is correct, following response will be returned.
 #### Target URL
 `ServerURL + "/signup"`
 #### Request
+Method: `POST`
+
 ###### Example
 ```
 {
@@ -87,6 +90,8 @@ If successful, an empty response with 200 OK will be returned.
 `ServerURL + "/changePassword"`
 
 #### Request
+Method: `POST`
+
 This request require authorization header, refer to [authorization](#authorization) section.
 
 ###### Example
@@ -115,6 +120,8 @@ If successful, an empty response with status 200 will be returned.
 `ServerURL + "/changeEmail"`
 
 #### Request
+Method: `POST`
+
 This request require authorization header, refer to [authorization](#authorization) section.
 
 ###### Example
