@@ -6,6 +6,7 @@
 1. [Request header](#request-header)
 1. [Authorization](#authorization)
 1. [Response to errors](#response-to-errors)
+1. [Get user information](#get-user-information)
 
 # API Documentation
 ## Sign-in
@@ -189,3 +190,38 @@ Authorization:Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE4NjkyMzI0Nz
 | Global element | Description                                     | Type   |
 |:-------------- |:----------------------------------------------- | ------ |
 | message        | Informative message to tell what error occurred | string |
+
+## Get user information
+#### Target URL
+`ServerURL + "/whoami"`
+
+#### Request
+Method: `GET`
+
+This request require authorization header, refer to [authorization](#authorization) section.
+
+
+###### Fields
+| Global element | Description       | Type   | required |
+|:-------------- |:----------------- | ------ | -------- |
+| newEmail       | New email | string | required |
+
+
+#### Response
+Possible status: `Code: 200, 400`
+
+If error occur, such as invalid JWT, refer to [Response to errors](#response-to-errors) section.
+
+If successful, an empty response with status 200 will be returned.
+
+###### Example response
+
+```
+{
+  "Username": "testUsername",
+  "FirstName": "testFirstname",
+  "LastName": "testLastname",
+  "Email": "test@Email.com",
+  "Ufid": "12345678"
+}
+```
