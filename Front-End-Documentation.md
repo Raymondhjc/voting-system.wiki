@@ -8,13 +8,13 @@ Click your username on right top corner. Click sign out button.
 #### User dashboard
 After Sign in, click your username on right top corner. Then click user dashboard button.
 
-###### Change password.
+- Change password:
 Click password row in user dashboard. Then insert your original password and new password. click modify.
 
-###### Change Email.
+- Change Email:
 Click email row in user dashboard. Then insert your new email and click modify.
 
-## SHOW THE RESULT
+#### SHOW THE RESULT
 This function is meant to display the voting result.
 
 On the showing page:
@@ -23,7 +23,7 @@ On the showing page:
 - name, number of votes and the rate are displayed under each tab.  
 - one button is allowed to check the ballots manually.
 
-## CHECK THE BALLOTS
+#### CHECK THE BALLOTS
 This function is meant to check the ballots manually.
 
 On this page:
