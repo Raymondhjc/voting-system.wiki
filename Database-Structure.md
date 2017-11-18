@@ -23,21 +23,21 @@ Development configuration:
 | theUsername | testFirstname | testLastname | test@email.com | 12345678 | false         |
 | ...         | ...           | ...          | ...            | ...      | ...           | 
 
-- ElectionInfo Table: (table name: election)
+- ElectionInfo Table: (table name: elections)
 
 | electionId  | name            | startDate    | endDate      | status      |
 | ----------- | --------------- | ------------ | ------------ | ----------- |
 | A123456     | testElectionName| 10/01/2017   | 11/01/2017   | open        |
 | ...         | ...             | ...          | ...          | ...         | 
 
-- Question Table: (table name: question)
+- Question Table: (table name: questions)
 
 | questionId  | electionId      | name         | optionType   |
 | ----------- | --------------- | ------------ | ------------ |
 | 0000100     | sectionName     | testQName    | single       |
 | ...         | ...             | ...          | ...          |
 
-- option Table: (table name: option)
+- option Table: (table name: options)
 
 | optionId    | questionId      | label        | 
 | ----------- | --------------- | ------------ |
