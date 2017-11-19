@@ -43,3 +43,20 @@ Development configuration:
 | ----------- | --------------- | ------------ |
 | 0012345     | 0000100         | testOpt      |
 | ...         | ...             | ...          |
+
+- result Table: (table name: result)
+
+| ID          | optionName | questionID   | eletionID | soundvotes | unsurevotes | totalvotes | 
+| --------    | ---------- | ------------ | --------- | ---------- | ----------- | ---------- |
+| 0012345     | Helen      | 0000001      | 00000123  | 1287       | 234         | 1521       |
+| ...         | ...        | ...          | ...       | ...        | ...         | ...        |
+
+- ballot Table: (table name: ballots)
+
+| ballotID    | rateOfRight | questionID   | optionID | optionName |
+| ----------- | ----------- | ------------ | -------- | ---------- |
+| 0012345     | 80          | 0000001      | 2        | Helen      |  
+| ...         | ...         | ...          | ...      | ...        |
+
+
+
