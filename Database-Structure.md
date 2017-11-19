@@ -25,10 +25,10 @@ Development configuration:
 
 - ElectionInfo Table: (table name: elections)
 
-| electionId  | name            | startDate    | endDate      | status      |
-| ----------- | --------------- | ------------ | ------------ | ----------- |
-| A123456     | testElectionName| 10/01/2017   | 11/01/2017   | open        |
-| ...         | ...             | ...          | ...          | ...         | 
+| electionId  | name            | startDate    | endDate      | status      | admin     | counter | inspector |
+| ----------- | --------------- | ------------ | ------------ | ----------- | --------- | ------- | --------- |
+| A123456     | testElectionName| 10/01/2017   | 11/01/2017   | open        | adminName | couName | InspName  |
+| ...         | ...             | ...          | ...          | ...         | ...       | ...     | ...       | 
 
 - Question Table: (table name: questions)
 
@@ -39,10 +39,10 @@ Development configuration:
 
 - option Table: (table name: options)
 
-| optionId    | questionId      | label        | 
-| ----------- | --------------- | ------------ |
-| 0012345     | 0000100         | testOpt      |
-| ...         | ...             | ...          |
+| optionId    | questionId      | label        | count        |
+| ----------- | --------------- | ------------ | ------------ |
+| 0012345     | 0000100         | testOpt      | 1500         |
+| ...         | ...             | ...          | ...          |
 
 - result Table: (table name: result)
 
