@@ -234,3 +234,11 @@ If successful, an empty response with status 200 will be returned.
 Method: `POST`
 
    This Method requires the front end send a JSON contains the changed answers and election ID.
+###### Example response
+```
+{
+"BallotID": 102,
+"ElectionID": 1,
+"Results":["Answer1","Answer2","Answer3"]
+}
+```
