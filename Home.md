@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the voting-system wiki!
 
-Voting-system is a project of optical scan voting system. The project is still under development.
+Voting-system is a project of optical scan voting system. Based on Angular 4, Go, MySQL.  
 
 # Functionality
 * Users are able to upload scanned ballot images to server
