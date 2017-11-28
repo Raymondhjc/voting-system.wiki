@@ -17,3 +17,24 @@ Voting-system is a project of optical scan voting system. Based on Angular 4, Go
 
 **SignIn**
 ![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/signinPage.png)
+
+**Admin Dashboard**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/adminDashboard.png)
+
+**User Dashboard**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/userDashboard.png)
+
+**Welcome page**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/welcomePage.jpg)
+
+**Current Election**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/currentElection.png)
+
+**Data View**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/dataviewPage.png)
+
+**Ballot Check**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/ballotCheckPage.png)
+
+**Add Election**
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/addElectionPage.jpg)
