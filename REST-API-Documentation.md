@@ -7,7 +7,7 @@
 1. [Authorization](#authorization)
 1. [Response to errors](#response-to-errors)
 1. [Get user information](#get-user-information)
-1. [change ballot data](#change ballot data)
+1. [change ballot data](#change-ballot-data)
 # API Documentation
 ## Sign-in
 #### Target URL
@@ -225,7 +225,7 @@ If successful, an empty response with status 200 will be returned.
   "Ufid": "12345678"
 }
 ```
-## change ballot data
+## change-ballot-data
 
 #### Target URL
 `ServerURL + "/ballotcheck"`
