@@ -7,7 +7,7 @@
 1. [Authorization](#authorization)
 1. [Response to errors](#response-to-errors)
 1. [Get user information](#get-user-information)
-1. [change ballot data](#change-ballot-data)
+1. [Change ballot data](#change-ballot-data)
 # API Documentation
 ## Sign-in
 #### Target URL
