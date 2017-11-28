@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Search Image](#Function:-Search-Image)
+1. [Search Image](#Function:Search-Image)
 1. [Sign-up](#sign-up)
 1. [Change password](#change-password)
 1. [Change email](#change-email)
@@ -9,7 +9,7 @@
 1. [Get user information](#get-user-information)
 1. [Change ballot data](#change-ballot-data)
 
-## Function: Search Image
+## Function:Search-Image
 - One search button at the bottom of the search card can let user search the image id like "1 or 2 or 3", and the responding image will shows in the right hand side card. If there are several images have same part of id, like '11 and 1'. There will be several images shows in the right hand side card. Before second research, user should press reset button first.
 
 - One reset button at the bottom of the search card can clear the input and shows the image with id '1' in the right hand side card.
