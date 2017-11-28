@@ -12,8 +12,8 @@ Voting-system is a project of optical scan voting system. Based on Angular 4, Go
 * Users are able to retrieve image data from server.
 
 # Screenshots
-SignUp
+**SignUp**
 ![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/signupPage.png)
 
-SignIn
+**SignIn**
 ![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/signinPage.png)
