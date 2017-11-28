@@ -56,3 +56,4 @@ Voting-system is a project of optical scan voting system. Based on Angular 4, Go
 **Add Election**
 
 ![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/addElectionPage.jpg)
+
