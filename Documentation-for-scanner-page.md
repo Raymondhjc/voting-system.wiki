@@ -33,14 +33,14 @@ Development configuration:
 
 | pictureId  | pictureAddress |
 | ---------- | -------------- |
-| ImageID    | testFirstname  |
+| ImageID    | ImageAddress  |
 | ...         | ...           | 
 
 
 # API Documentation
 ## getImage
 #### Target URL
-`ServerURL + "/getImage"`
+`ServerURL + "/download"`
 
 #### Request
 Method: `REQUEST`
@@ -48,7 +48,8 @@ Method: `REQUEST`
 ###### Example
 ```
 {
-  "imageid":"imageId"
+  "pictureid":"6",
+  "pictureaddress":"ImageFiles/GoToWebinar000.png"
 }
 ```
 ###### Fields
