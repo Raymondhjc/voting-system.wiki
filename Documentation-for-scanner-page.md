@@ -1,5 +1,3 @@
-# Table of Contents
-1. [Search Image](##Search-Image)
 
 
 ## Function: Search Image
