@@ -21,6 +21,7 @@ On the showing page:
 - three options to click to show the result of different questions.
 - three tabs under each question's table, showing the number of ballots we can make sure, cannot make sure and the sum of them.
 - name, number of votes and the rate are displayed under each tab.  
+- a graph to show the data directly.
 - one button is allowed to check the ballots manually.
 
 #### CHECK THE BALLOTS
@@ -31,3 +32,4 @@ On this page:
 - two buttons to click to change the ballot to a previous one and a next one.
 - questions and answers to them are shown on the right side. we could click the buttons to change the answers to the questions corresponding to the ballot.
 - one submit button to submit the answers to the question and clean the selected answers on this page.
+- one return button to return to the showing page.
