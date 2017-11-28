@@ -225,7 +225,7 @@ If successful, an empty response with status 200 will be returned.
   "Ufid": "12345678"
 }
 ```
-##change ballot data
+## change ballot data
 
 #### Target URL
 `ServerURL + "/ballotcheck"`
