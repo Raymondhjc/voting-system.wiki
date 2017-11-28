@@ -7,7 +7,7 @@
 
 
 ## Function: Count Image Number
-- One count button at the button of the count card can count the total number of the image.
+- One count button at the button of the count card can count the total number of the searched image. At the beginning, it will count the total number of the images.
 - One reset button at the button of the count card can clear the number shows in the count card. Also it can reset the image shows in the right hand side bar. 
 
 
@@ -43,7 +43,7 @@ Development configuration:
 `ServerURL + "/download"`
 
 #### Request
-Method: `REQUEST`
+Method: `GET`
 
 ###### Example
 ```
@@ -59,5 +59,29 @@ Method: `REQUEST`
 
 #### Response
 Possible status: `Code: 200, 404` 
-If the image id found in the database, the image address will be returned.
+If the image id found in the database, the image id and address will be returned.
 If the image id does not exist in the database, will return error.
+
+## uploadImage
+#### Target URL
+`ServerURL + "/upload"`
+
+#### Request
+Method:`POST`
+
+###### Example
+```
+{
+  "pictureaddress":"ImageFiles/GoToWebinar000.png"
+}
+```
+###### Fields
+| Global element | Description | Type |
+|:-------------- |:----------- | ---- |
+| pictureid        | The image id to insert | int |
+| pictureaddress        | The image address | string |
+#### Response
+Possible status: `Code: 200, 400` 
+If the image is found in the local machine, the image will upload to server, it will return 200.
+If the image insert into database table, it will return 200;
+If the image does not exist in the local machine or can't store in database, will return 400.
