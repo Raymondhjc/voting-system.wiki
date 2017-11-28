@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Search Image](#Search-Image-Function)
 1. [Count Image Number](#Count-Image-Number-Function)
-
+1. [Display Image](#Display-Image-Function)
 
 ## Search Image Function
 - One search button at the bottom of the search card can let user search the image id like "1 or 2 or 3", and the responding image will shows in the right hand side card. If there are several images have same part of id, like '11 and 1'. There will be several images shows in the right hand side card. Before second research, user should press reset button first.
@@ -15,7 +15,7 @@
 - One reset button at the button of the count card can clear the number shows in the count card. Also it can reset the image shows in the right hand side bar. 
 
 
-## Function: Display Image
+## Display Image Function
 - At first, all of the picture can be checked by using previous and next button. After the search, it will only display images as mentioned ahead.
 - Name of the image will shows in the right top of the image display card.
 - Previous button will be disabled when there is no image before current image.
