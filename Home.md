@@ -14,3 +14,6 @@ Voting-system is a project of optical scan voting system. Based on Angular 4, Go
 # Screenshots
 SignUp
 ![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/signupPage.png)
+
+SignIn
+![](https://github.com/Raymondhjc/voting-system/blob/master/DocImage/signinPage.png)
